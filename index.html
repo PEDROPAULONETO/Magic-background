@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Magic Background Generator</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./src/css/reset.css">
+    <link rel="stylesheet" href="./src/css/styles.css">
+    <link rel="stylesheet" href="./src/css/responsive.css">
+  </head>
+  <body>
+    <header class="header">
+      <h1>Magic Background Generator</h1>
+      <p class="subtitle">
+        Transform your ideas into stunning backgrounds with just a click!
+      </p>
+    </header>
+
+    <main class="container">
+      <section class="card main">
+        <h2 class="card-header">Description your background idea</h2>
+
+        <form class="form-group">
+          <textarea
+            rows="5"
+            id="description"
+            placeholder="Ex: Um gradiente azul suave que vai de azul claro ao azul escuro. 
+            Ex: One soft blue gradient that goes from light blue to dark blue."
+          ></textarea>
+          <button id="generate-btn" class="btn-magic">
+            <span id="btn-text">Generate Magic Background</span>
+          </button>
+        </form>
+      </section>
+
+      <section id="preview-section" class="preview-card"></section>
+
+      <section id="code-output" class="code-grid">
+        <div class="card code-card">
+          <h3 class="code-title">HTML Code</h3>
+
+          <pre id="html-code" class="code-block"></pre>
+        </div>
+
+        <div class="card code-card">
+          <h3 class="code-title">CSS Code</h3>
+
+          <pre id="css-code" class="code-block"></pre>
+        </div>
+      </section>
+    </main>
+
+    <script src="./src/js/index.js"></script>
+
+  </body>
+</html>
